@@ -189,3 +189,5 @@ O foco foi construir uma visão estratégica completa, conectando crescimento, e
 
 
 ## 🔗 Acesse o Dashboard
+
+[![Dashboard Power BI](visao_geral.png)](https://app.powerbi.com/view?r=eyJrIjoiZDA0ZDk0YzQtYzE4MS00NWVlLWI5N2QtODIxNDFhMWVjMmYwIiwidCI6IjFjMzhiNzI5LWYyYzItNDdkNS05MmRmLTUyNWI5YTY1Y2RkOCJ9)
